@@ -1,4 +1,5 @@
 - [ ] On reaction added, animate the count number from top to bottom (like in Slack)
+- [ ] When receiving or sending a private message, the conversation moves to top
 - [ ] On selecting a new account in 'Switch Account' animate selected to move first in list
-- [ ] Make sure all navigation animations look correct- [ ] Make sure all navigation animations look correct
+- [ ] Make sure all navigation animations look correct
 - [ ] When adding or removing a reaction, the number animates from top or bottom (similar to several mobile apps)
